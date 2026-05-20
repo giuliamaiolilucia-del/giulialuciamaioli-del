@@ -1,4 +1,4 @@
-# Hi, I'm Giulia 👋
+# Hi, I'm Giulia
 
 Biomedical Engineer specialized in Neuroengineering and Rehabilitation Engineering.
 
